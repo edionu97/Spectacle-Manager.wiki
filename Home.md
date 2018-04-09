@@ -1,6 +1,6 @@
 ## 1._Login_
 
-The first thing that you have to do after you download the application is to** log in**.
+The first thing that you have to do after you download the application is to **log in**.
 For login you need to have an existing account.
 In the first field you have to enter your username,and in the second field you have to enter your password.
 If you enter something does not exist in database,a red message will appear in the top of the window.
