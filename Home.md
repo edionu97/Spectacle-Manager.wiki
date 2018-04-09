@@ -23,3 +23,9 @@ You have to click on the sale tab,which is located in the left side of the appli
 In case that he already bougth tickets to the same spectacle or in case he want more seats than are availave the transaction is canceled and the employee is informed through a window.
 
 ![](https://github.com/edionu97/Spectacle-Manager/blob/master/sell%20errors.gif)
+
+## 4._Logout_
+All you have to do is to press the logout button,and a pop-up window will appear.If you click on yes,then the main window will close and the login-window will be displayed.
+
+![](https://github.com/edionu97/Spectacle-Manager/blob/master/logout.gif)
+
