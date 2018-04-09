@@ -12,3 +12,14 @@ Also it is required that both,username filed and password field to be completed.
 
 You may need to search a spectacle by it's starting date,so with this application if verry simple.All you have to do is to press the sell tab in the left side of the window and to choose a date from the calendar.After that in the pop-up window will appear only those which start on the selected date.
 ![](https://github.com/edionu97/Spectacle-Manager/blob/master/search.gif)
+
+## 3._Sale_
+
+You have to click on the sale tab,which is located in the left side of the application.After that you have to enter the client's name,the number of seats he want to buy,and to select the spectacle the spectacle he wants to go from the list.
+
+![](https://github.com/edionu97/Spectacle-Manager/blob/master/sell.gif)
+
+
+In case that he already bougth tickets to the same spectacle or in case he want more seats than are availave the transaction is canceled and the employee is informed through a window.
+
+![](https://github.com/edionu97/Spectacle-Manager/blob/master/sell%20errors.gif)
